@@ -20,15 +20,25 @@ body {
  color:#49354d;
 }
 header {
- background:linear-gradient(120deg,#EFCBC5,#F8EAE5);;
- text-align:center;
- padding:40px 15px;
+  background:
+    repeating-linear-gradient(
+      135deg,
+      transparent 0px,
+      transparent 35px,
+      rgba(190,150,90,0.10) 36px,
+      transparent 38px
+    ),
+    linear-gradient(120deg, #f2d9d1, #f8e9df, #efd5ca);
+  text-align: center;
+  padding: 40px 15px;
+  border-bottom: 2px solid #c9a46a;
 }
 header h1 {
- font-size:36px;
- letter-spacing:3px;
- color:#60463F;
- margin:0;
+  font-family: Georgia, serif;
+  font-size: 36px;
+  letter-spacing: 3px;
+  color: #60483f;
+  margin: 0;
 }
 header p {font-size:14px}
 nav {
@@ -41,11 +51,12 @@ nav {
  z-index:5;
 }
 nav a {
- color:#60463F;
- text-decoration:none;
- font-size:12px;
- font-weight:bold;
- margin:0 7px;
+  color: #704f43;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 10px;
+  letter-spacing: 1px;
 }
 .hero {
  text-align:center;
@@ -53,8 +64,11 @@ nav a {
  background:#FFF8F2;
 }
 .hero h2 {
- font-size:30px;
- color:#60463F;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: bold;
+  color: #60483f;
+  letter-spacing: 1px;
 }
 .hero p {line-height:1.8}
 .btn {
